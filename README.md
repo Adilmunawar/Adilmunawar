@@ -1,84 +1,148 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Adil Munawar, Project Lead at Nexus Orbits Pakistan and ML Developer at Zaraat Dost">
+  <img src="assets/banner-light.svg" width="100%" alt="Adil Munawar. Head of AI at AOS Group, Co-Founder of NovaScope, Project Lead at Nexus Orbits">
 </picture>
 
 <p align="center">
-  <a href="https://adilmunawar.vercel.app">Portfolio</a>
+  <a href="https://www.adilmunawar.com">Portfolio</a>
   &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/adilmunawar">LinkedIn</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://leetcode.com/u/AdilMunawar/">LeetCode</a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:adilmunawarx@gmail.com">Email</a>
 </p>
 
-I am Project Lead at Nexus Orbits Pakistan and ML Developer at Zaraat Dost Private Limited, part of AOS Group. My work sits in three areas: geospatial machine learning, private cloud architecture, and multi tenant SaaS products.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img src="assets/stats-dark.svg" width="100%" alt="LeetCode and GitHub ranks and stats, updated daily">
+</picture>
 
-## Featured: Argus
+<p align="center"><sub>Live from the public LeetCode and GitHub profiles, refreshed every day by <a href=".github/workflows/update-stats.yml">a workflow</a>. Last update <!--stats-asof-->12 December 2026<!--/stats-asof-->.</sub></p>
 
-**[Argus](https://github.com/Adilmunawar/ARGUS)** is a blueprint for a sovereign private cloud: a complete design for moving workloads off AWS and onto owned hardware, for teams that need data residency, GPU capacity and operational control.
+Geospatial AI and platform architect specialising in Earth observation, production machine learning and web systems architecture. I lead AI at AOS Group, co-founded NovaScope and lead delivery at Nexus Orbits, building the systems that turn satellite imagery into maps, products and platforms people rely on.
 
-Every component is backed by a decision record that names the options rejected and what they cost, and a validation status page grades each claim as verified, grounded, reasoned or assumed, so the plan says plainly what is still unproven.
+## Work
 
 <table>
   <tr>
-    <td><b>Decisions</b></td>
-    <td>34 architecture decision records, a threat model, runbooks, and a hardware and licensing bill of materials</td>
+    <td width="50%" valign="top">
+      <b>AOS Group</b><br>
+      <sub>Head of AI &middot; since November 2026</sub><br><br>
+      I set the AI direction for the group and lead the team that builds it: Earth observation models, production ML platforms and the agents that run on top of them.<br><br>
+      <a href="https://www.adilmunawar.com">Portfolio</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>NovaScope</b><br>
+      <sub>Co-founder</sub><br><br>
+      One-metre, ten-band satellite imagery for any place on Earth. I own the product, the imaging models and the platform that delivers them.<br><br>
+      <a href="https://www.adilmunawar.com/work/novascope">Case study</a> &middot; <a href="https://novascope.uk">novascope.uk</a>
+    </td>
   </tr>
   <tr>
-    <td><b>Built so far</b></td>
-    <td>Web console prototype with 15 screens, browser RDP and SSH, and 413 passing tests; a self hosted Docker Compose stack; a PowerShell module</td>
-  </tr>
-  <tr>
-    <td><b>Platform</b></td>
-    <td>Windows Server, Hyper V, Service Fabric, Active Directory, GitOps, zero trust</td>
-  </tr>
-  <tr>
-    <td><b>Targets</b></td>
-    <td>RPO 15 minutes, RTO 8 hours for full site loss, 99.9% availability</td>
-  </tr>
-  <tr>
-    <td><b>Status</b></td>
-    <td>Planning stage, v0.12.0. Published to read and discuss, all rights reserved</td>
+    <td width="50%" valign="top">
+      <b>Zaraat Dost</b><br>
+      <sub>AI lead &middot; AOS Group</sub><br><br>
+      Agri intelligence for sugar mills: season-wide cane maps, weekly harvest monitoring and field boundaries across 21,400 km² of catchments.<br><br>
+      <a href="https://www.adilmunawar.com/#work">Selected work</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Nexus Orbits</b><br>
+      <sub>Project lead</sub><br><br>
+      Full-scale software for clients at home and abroad: platforms, dashboards, field apps, cloud and security, from first plan to handover.<br><br>
+      <a href="https://www.adilmunawar.com/software">Software and services</a>
+    </td>
   </tr>
 </table>
 
-## Selected projects
+### Delivered systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://www.adilmunawar.com/projects/crop-classification">Crop classification</a></b><br>
+      <sub>Production ML &middot; Zaraat Dost</sub><br><br>
+      Parcel-level crop maps with a confidence score for every class, ready for mill and field teams to act on.<br><br>
+      <a href="https://www.adilmunawar.com/case-studies/crop-type-classification">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://www.adilmunawar.com/projects/farm-digitisation">Field-boundary digitization</a></b><br>
+      <sub>Earth observation &middot; Zaraat Dost</sub><br><br>
+      Satellite imagery turned into closed, GIS-ready field parcels with a review step for corrections, replacing manual tracing.<br><br>
+      <a href="https://www.adilmunawar.com/case-studies/farm-digitisation-pipeline">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://www.adilmunawar.com/projects/model-serving">Model serving and scheduled inference</a></b><br>
+      <sub>MLOps &middot; client delivery</sub><br><br>
+      On-demand and scheduled model runs that keep maps current as new imagery arrives, with versioned models and run logs.<br><br>
+      <a href="https://www.adilmunawar.com/case-studies/model-serving-scheduled-inference">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://www.adilmunawar.com/projects/enterprise-rag">Enterprise RAG</a></b><br>
+      <sub>AI systems &middot; client delivery</sub><br><br>
+      Question answering over a private knowledge base that cites its sources and says plainly when it does not know.<br><br>
+      <a href="https://www.adilmunawar.com/case-studies/enterprise-rag-pipeline">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://www.adilmunawar.com/projects/agentic-mcp-tool-server">Agentic workflows and MCP tool server</a></b><br>
+      <sub>Agentic AI &middot; client delivery</sub><br><br>
+      Agents that act on internal systems through typed tools, with scoped permissions, confirmation gates and a full audit trail.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://www.adilmunawar.com/software">Public sector and enterprise platforms</a></b><br>
+      <sub>Web platforms &middot; AOS</sub><br><br>
+      A department-wide platform with staff portal, offline field app, public web and API, and a land records data layer tuned for faster responses and lighter servers.
+    </td>
+  </tr>
+</table>
+
+### What I deliver
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Machine learning and remote sensing</b><br><sub>Field and crop maps, delivered as models you can run</sub></td>
+    <td width="50%" valign="top"><b>RAG and agentic systems</b><br><sub>Grounded answers, MCP tool servers, guardrails</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Full-stack products</b><br><sub>Web products, dashboards and internal tools</sub></td>
+    <td width="50%" valign="top"><b>Data and cloud engineering</b><br><sub>Pipelines from raw imagery to queryable data</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Mobile and offline apps</b><br><sub>Field apps that work offline and sync later</sub></td>
+    <td width="50%" valign="top"><b>Cloud and DevOps</b><br><sub>Containers, CI and repeatable deploys</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Security and access</b><br><sub>Roles, audit trails and hardening</sub></td>
+    <td width="50%" valign="top"><b>Databases and performance</b><br><sub>Query tuning, lower latency and server load</sub></td>
+  </tr>
+</table>
+
+## Open source and personal projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[QGIS MCP](https://github.com/Adilmunawar/QGIS_MCP)** | QGIS toolbox for open satellite, weather and elevation data, with a permission gated MCP server of 121 tools, an approval queue and an audit log, so AI agents can drive QGIS under human control | Python, PyQGIS, PyQt6, MCP |
-| **[ZD Claude Plugin](https://github.com/Adilmunawar/ZD-claude-plugin)** | Claude Code plugin marketplace that packages a team's geospatial engineering rules into 15 modules, 44 commands, 14 agents and tested hooks. MIT licensed, v7.6.1 | JavaScript, Python, PowerShell |
-| **[AdiCorp HR](https://github.com/Adilmunawar/AdiCorp)** ([live](https://adicorp.vercel.app)) | Multi tenant HR platform for attendance, leave, payroll, policies and hiring, with every business rule and permission enforced in the database | React, TypeScript, Supabase, PostgreSQL |
-| **[AdiGaze](https://github.com/Adilmunawar/AdiGaze)** ([live](https://adigaze.vercel.app)) | Resume intelligence platform that turns uploaded resumes into structured candidate records, then matches and ranks them against hiring needs | TypeScript, Supabase Edge Functions, Gemini |
-| **[AdiNox](https://github.com/Adilmunawar/AdiNox)** ([live](https://adinox.vercel.app)) | OTP authenticator and token manager with local persistence and Supabase authentication | React, TypeScript, Supabase |
+| **[ARGUS](https://github.com/Adilmunawar/ARGUS)** | Sovereign private cloud blueprint: 34 architecture decision records, runbooks, a self-hosted stack and a tested web console with browser RDP. All rights reserved | Windows Server, Hyper V, GitOps |
+| **[QGIS MCP](https://github.com/Adilmunawar/QGIS_MCP)** | Open data toolbox for QGIS, with a permission-gated MCP server, an approval queue and an audit log, so AI agents can drive QGIS under human control | Python, PyQGIS, MCP |
+| **[ZD Claude Plugin](https://github.com/Adilmunawar/ZD-claude-plugin)** | Claude Code plugins that package geospatial engineering practice as agents, skills and tested guardrails | JavaScript, Python, PowerShell |
+| **[AdiCorp](https://github.com/Adilmunawar/AdiCorp)** ([live](https://adicorp.vercel.app)) | Multi-tenant HR platform for attendance, leave, payroll and policies, with every rule and permission enforced in the database | React, TypeScript, Supabase |
+| **[AdiGaze](https://github.com/Adilmunawar/AdiGaze)** ([live](https://adigaze.vercel.app)) | Resume intelligence that turns uploaded resumes into structured candidate records, then matches and ranks them | TypeScript, Supabase Edge Functions |
+| **[AdiNox](https://github.com/Adilmunawar/AdiNox)** ([live](https://adinox.vercel.app)) | OTP authenticator and token manager with an encrypted local vault | React, TypeScript, Supabase |
+| **[Satellite Imagery Deep Learning](https://github.com/Adilmunawar/Satelite-Imagery-Deep-Learning)** | Curated reference list for deep learning on Earth observation imagery | Markdown |
 
-**More:** [Satellite Imagery Deep Learning](https://github.com/Adilmunawar/Satelite-Imagery-Deep-Learning), a curated reference list of Earth observation models.
-
-**Private:** AGIS, a geospatial intelligence platform for satellite analysis and field boundary detection. AdiARC, AI assisted modernization of legacy land records.
-
-## Machine learning
-
-Most of my model work is private to Zaraat Dost, so this section lists the architectures rather than repositories.
-
-| Model | Task | Approach |
-| --- | --- | --- |
-| HRNet W48 encoder with U-Net | Boundary segmentation on 0.3 m imagery | Patch inference with Hanning window blending and hysteresis thresholding, then graph based vector straightening |
-| Temporal attention U-Net | Crop mapping from Sentinel-2 | Segmentation over multi date image sequences |
-| SAM 2 | Zero shot field boundaries | Tiled inference with seam stitching and cleanup |
-| XGBoost | Land use classification | Twelve month spectral and vegetation index features per parcel |
-| Isolation Forest | Data cleaning | Removes cloud, shadow and sensor anomalies before classification |
-| Gemini | Document extraction and scoring | Resume parsing and candidate ranking in AdiGaze |
-
-## Stack
+## Toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv,ts,react,nextjs,nodejs,fastapi,dotnet,postgres,supabase,firebase,docker,githubactions,vercel,aws,gcp,azure,powershell,windows,linux&perline=11" alt="Python, PyTorch, scikit-learn, OpenCV, TypeScript, React, Next.js, Node.js, FastAPI, .NET, PostgreSQL, Supabase, Firebase, Docker, GitHub Actions, Vercel, AWS, Google Cloud, Azure, PowerShell, Windows, Linux">
 </p>
 
-| Area | Tools |
-| --- | --- |
-| Machine learning | PyTorch, timm, segmentation-models-pytorch, scikit-learn, XGBoost, OpenCV, Albumentations, Hugging Face Hub |
-| Geospatial | QGIS, PyQGIS, Google Earth Engine, PostGIS, Rasterio, GeoPandas, Shapely |
-| AI engineering | Model Context Protocol, Claude Code plugins, Gemini, Genkit |
-| Backend and data | Python, FastAPI, Node.js, .NET, PostgreSQL, Supabase, Firebase |
-| Frontend and mobile | TypeScript, React, Next.js, Vite, Tailwind CSS, shadcn/ui, TanStack Query, Expo |
-| Infrastructure | Docker, GitHub Actions, Windows Server, Hyper V, PowerShell, Prometheus, Grafana, OpenBao, Vercel, AWS, Google Cloud, Azure |
+<p align="center"><sub>Also QGIS, PostGIS, GDAL, Google Earth Engine, Model Context Protocol, Windows Server and Hyper V.</sub></p>
+
+## Contact
+
+<a href="https://www.adilmunawar.com">adilmunawar.com</a> &middot; <a href="https://www.linkedin.com/in/adilmunawar">LinkedIn</a> &middot; <a href="mailto:adilmunawarx@gmail.com">adilmunawarx@gmail.com</a>

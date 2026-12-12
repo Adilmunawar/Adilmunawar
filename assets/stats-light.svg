@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Ranks and stats as of 12 December 2026. LeetCode global ranking 9,582, 1,466 of 4,138 problems solved (320 easy, 594 medium, 552 hard), contest rating 1,765, top 10.13%, 24 badges. GitHub: 5,661 contributions in 2026, 10,808 all time, current streak 38 days, longest 80 days, 40 public repositories, 16 followers.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="Ranks and stats as of 12 December 2026. LeetCode global ranking 9,582, 1,466 of 4,138 problems solved (320 easy, 594 medium, 552 hard), contest rating 1,765, top 10.13%, 24 badges. GitHub: 5,662 contributions in 2026, 10,809 all time, current streak 38 days, longest 80 days, 40 public repositories, 16 followers.">
 <title>Ranks and stats, as of 12 December 2026</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
@@ -59,8 +59,8 @@
 <g class="f d1"><rect x="480" y="66" width="496" height="340" rx="12" fill="#ffffff" fill-opacity="1" stroke="#e6ebf7"/>
 <text x="502" y="98" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0b1426">GitHub</text>
 <text x="954" y="98" text-anchor="end" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8a93a3">@Adilmunawar</text></g>
-<g class="f d2"><text x="502" y="142" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2f56ff" style="font-variant-numeric:tabular-nums">5,661</text><text x="502" y="161" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">contributions, 2026</text></g>
-<g class="f d2"><text x="622" y="142" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#0b1426" style="font-variant-numeric:tabular-nums">10,808</text><text x="622" y="161" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">all time</text></g>
+<g class="f d2"><text x="502" y="142" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2f56ff" style="font-variant-numeric:tabular-nums">5,662</text><text x="502" y="161" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">contributions, 2026</text></g>
+<g class="f d2"><text x="622" y="142" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#0b1426" style="font-variant-numeric:tabular-nums">10,809</text><text x="622" y="161" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">all time</text></g>
 <g class="f d3"><text x="742" y="142" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#0b1426" style="font-variant-numeric:tabular-nums">38d</text><text x="742" y="161" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">current streak</text></g>
 <g class="f d3"><text x="862" y="142" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#0b1426" style="font-variant-numeric:tabular-nums">80d</text><text x="862" y="161" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">longest streak</text></g>
 <rect class="c" style="animation-delay:0.360s" x="502.0" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#ebeff9"/>
@@ -185,7 +185,7 @@
 <rect class="c" style="animation-delay:0.524s" x="651.6" y="211.6" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.534s" x="651.6" y="220.4" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.544s" x="651.6" y="229.2" width="7.2" height="7.2" rx="1.6" fill="#ebeff9"/>
-<rect class="c" style="animation-delay:0.554s" x="651.6" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#ebeff9"/>
+<rect class="c" style="animation-delay:0.554s" x="651.6" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.564s" x="651.6" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.516s" x="660.4" y="194.0" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/>
 <rect class="c" style="animation-delay:0.526s" x="660.4" y="202.8" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
@@ -290,9 +290,9 @@
 <rect class="c" style="animation-delay:0.732s" x="774.8" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
 <rect class="c" style="animation-delay:0.684s" x="783.6" y="194.0" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.694s" x="783.6" y="202.8" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
-<rect class="c" style="animation-delay:0.704s" x="783.6" y="211.6" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
+<rect class="c" style="animation-delay:0.704s" x="783.6" y="211.6" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
 <rect class="c" style="animation-delay:0.714s" x="783.6" y="220.4" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
-<rect class="c" style="animation-delay:0.724s" x="783.6" y="229.2" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/>
+<rect class="c" style="animation-delay:0.724s" x="783.6" y="229.2" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.734s" x="783.6" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.744s" x="783.6" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.696s" x="792.4" y="194.0" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
@@ -316,7 +316,7 @@
 <rect class="c" style="animation-delay:0.750s" x="810.0" y="220.4" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
 <rect class="c" style="animation-delay:0.760s" x="810.0" y="229.2" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.770s" x="810.0" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
-<rect class="c" style="animation-delay:0.780s" x="810.0" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
+<rect class="c" style="animation-delay:0.780s" x="810.0" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.732s" x="818.8" y="194.0" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.742s" x="818.8" y="202.8" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/>
 <rect class="c" style="animation-delay:0.752s" x="818.8" y="211.6" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
@@ -394,7 +394,7 @@
 <rect class="c" style="animation-delay:0.872s" x="906.8" y="211.6" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.882s" x="906.8" y="220.4" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
 <rect class="c" style="animation-delay:0.892s" x="906.8" y="229.2" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
-<rect class="c" style="animation-delay:0.902s" x="906.8" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
+<rect class="c" style="animation-delay:0.902s" x="906.8" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.912s" x="906.8" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/>
 <text x="915.6" y="187" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#8a93a3">Nov</text>
 <rect class="c" style="animation-delay:0.864s" x="915.6" y="194.0" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
@@ -438,22 +438,22 @@
 <rect class="c" style="animation-delay:0.954s" x="959.6" y="220.4" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/>
 <rect class="c" style="animation-delay:0.964s" x="959.6" y="229.2" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/>
 <rect class="c" style="animation-delay:0.974s" x="959.6" y="238.0" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/>
-<rect class="c" style="animation-delay:0.984s" x="959.6" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/>
-<g class="f d4" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a93a3"><text x="502" y="271.6">6,100 contributions in the last year</text><text x="876" y="271.6">Less</text><rect x="908.0" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#ebeff9"/><rect x="916.8" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/><rect x="925.6" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/><rect x="934.4" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/><rect x="943.2" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/><text x="960" y="271.6">More</text></g>
+<rect class="c" style="animation-delay:0.984s" x="959.6" y="246.8" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/>
+<g class="f d4" font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8a93a3"><text x="502" y="271.6">6,101 contributions in the last year</text><text x="876" y="271.6">Less</text><rect x="908.0" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#ebeff9"/><rect x="916.8" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#c3d0ff"/><rect x="925.6" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#8aa3ff"/><rect x="934.4" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#4d6cff"/><rect x="943.2" y="263.6" width="7.2" height="7.2" rx="1.6" fill="#1f3fd6"/><text x="960" y="271.6">More</text></g>
 <text class="f d5" x="502" y="318" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#56627a">Top languages, public repositories</text>
 <g class="bar" style="animation-delay:.6s"><rect x="502" y="328" width="452" height="8" rx="4" fill="#edf1fb"/>
-<rect x="502.0" y="328" width="299.5" height="8" fill="#3178c6"/>
-<rect x="803.5" y="328" width="48.2" height="8" fill="#336790"/>
-<rect x="853.7" y="328" width="40.3" height="8" fill="#3572A5"/>
-<rect x="896.0" y="328" width="33.4" height="8" fill="#f1e05a"/>
+<rect x="502.0" y="328" width="298.9" height="8" fill="#3178c6"/>
+<rect x="802.9" y="328" width="47.8" height="8" fill="#336790"/>
+<rect x="852.6" y="328" width="40.9" height="8" fill="#3572A5"/>
+<rect x="895.5" y="328" width="33.9" height="8" fill="#f1e05a"/>
 <rect x="931.4" y="328" width="14.6" height="8" fill="#663399"/>
 <rect x="948.0" y="328" width="4.0" height="8" fill="#e34c26"/>
 </g>
 <g class="f d6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">
-<circle cx="506" cy="352" r="4" fill="#3178c6"/><text x="515" y="356" fill="#0b1426">TypeScript <tspan fill="#8a93a3">66.7%</tspan></text>
-<circle cx="658" cy="352" r="4" fill="#336790"/><text x="667" y="356" fill="#0b1426">PLpgSQL <tspan fill="#8a93a3">11.1%</tspan></text>
-<circle cx="810" cy="352" r="4" fill="#3572A5"/><text x="819" y="356" fill="#0b1426">Python <tspan fill="#8a93a3">9.4%</tspan></text>
-<circle cx="506" cy="372" r="4" fill="#f1e05a"/><text x="515" y="376" fill="#0b1426">JavaScript <tspan fill="#8a93a3">7.8%</tspan></text>
+<circle cx="506" cy="352" r="4" fill="#3178c6"/><text x="515" y="356" fill="#0b1426">TypeScript <tspan fill="#8a93a3">66.6%</tspan></text>
+<circle cx="658" cy="352" r="4" fill="#336790"/><text x="667" y="356" fill="#0b1426">PLpgSQL <tspan fill="#8a93a3">11.0%</tspan></text>
+<circle cx="810" cy="352" r="4" fill="#3572A5"/><text x="819" y="356" fill="#0b1426">Python <tspan fill="#8a93a3">9.5%</tspan></text>
+<circle cx="506" cy="372" r="4" fill="#f1e05a"/><text x="515" y="376" fill="#0b1426">JavaScript <tspan fill="#8a93a3">8.0%</tspan></text>
 <circle cx="658" cy="372" r="4" fill="#663399"/><text x="667" y="376" fill="#0b1426">CSS <tspan fill="#8a93a3">3.7%</tspan></text>
 <circle cx="810" cy="372" r="4" fill="#e34c26"/><text x="819" y="376" fill="#0b1426">HTML <tspan fill="#8a93a3">1.3%</tspan></text>
 </g>
@@ -464,7 +464,7 @@
 <circle cx="244.28000000000003" cy="428" r="2" fill="#8a93a3"/>
 <text x="255.28000000000003" y="432" fill="#56627a"><tspan fill="#0b1426" font-weight="700">16</tspan> followers</text>
 <circle cx="356.92" cy="428" r="2" fill="#8a93a3"/>
-<text x="367.92" y="432" fill="#56627a"><tspan fill="#0b1426" font-weight="700">1,131</tspan> commits, last year</text>
+<text x="367.92" y="432" fill="#56627a"><tspan fill="#0b1426" font-weight="700">1,132</tspan> commits, last year</text>
 <circle cx="556.2" cy="428" r="2" fill="#8a93a3"/>
 <text x="567.2" y="432" fill="#56627a"><tspan fill="#0b1426" font-weight="700">4</tspan> LeetCode contests</text>
 <circle cx="719.3800000000001" cy="428" r="2" fill="#8a93a3"/>

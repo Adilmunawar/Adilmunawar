@@ -20,7 +20,7 @@
   <img src="assets/stats-dark.svg" width="100%" alt="LeetCode and GitHub ranks and stats, updated daily">
 </picture>
 
-<p align="center"><sub>Live from the public LeetCode and GitHub profiles, refreshed every day by <a href=".github/workflows/update-stats.yml">a workflow</a>. Last update <!--stats-asof-->14 December 2026<!--/stats-asof-->.</sub></p>
+<p align="center"><sub>Live from the public LeetCode and GitHub profiles, refreshed every day by <a href=".github/workflows/update-stats.yml">a workflow</a>. Last update <!--stats-asof-->15 December 2026<!--/stats-asof-->.</sub></p>
 
 Geospatial AI and platform architect specialising in Earth observation, production machine learning and web systems architecture. I lead AI at AOS Group, co-founded NovaScope and lead delivery at Nexus Orbits, building the systems that turn satellite imagery into maps, products and platforms people rely on.
 

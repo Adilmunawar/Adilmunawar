@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "leetcode": {
-    "ranking": 9611,
+    "ranking": 9615,
     "solved": 1466,
     "easy": 320,
     "medium": 594,
@@ -21,10 +21,10 @@
   },
   "github": {
     "year": 2026,
-    "contributions": 5962,
-    "lastYear": 6370,
-    "allTime": 11110,
-    "currentStreak": 41,
+    "contributions": 5992,
+    "lastYear": 6390,
+    "allTime": 11139,
+    "currentStreak": 42,
     "longestStreak": 80,
     "commits": 1101,
     "pullRequests": 0,
@@ -67,10 +67,6 @@
     ],
     "heat": [
       [
-        [
-          "2025-12-16",
-          10
-        ],
         [
           "2025-12-17",
           10
@@ -1630,6 +1626,10 @@
         [
           "2026-12-15",
           3
+        ],
+        [
+          "2026-12-16",
+          30
         ]
       ]
     ]
